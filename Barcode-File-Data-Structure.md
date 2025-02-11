@@ -35,11 +35,11 @@ All numbers must be zero filled.
 
 ### Compliance Indicator
 
-The compliance indicator is the first byte of the header and indicates the start of the barcode file. It is always the At sign (`"@"`) ([ASCII Code 64](https://www.ascii-code.com/64)).
+The _Compliance Indicator_ is the first byte of the header and indicates the start of the barcode file. The Compliance Indicator for this application is the At Sign (`"@"`) ([ASCII Code 64](https://www.ascii-code.com/64)).
 
 ### Data Element Separator
 
-TODO
+The _Data Element Separator_ is used to indicate that a new data element is to follow, and that the current field is terminated. Whenever a Data Element Separator is encountered (within a Subfile type which uses Data Element Separators), the next character(s) shall either be a Segment Terminator or shall define the contents of the next field according to the template of the specific Subfile. The Data Element Separator for this application is the Line Feed character (`“\n”`) ([ASCII Code 10](https://www.ascii-code.com/10)). The Data Element Separator is the second character of the header.
 
 ### Record Separator
 
