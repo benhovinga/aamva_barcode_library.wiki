@@ -33,7 +33,7 @@ The header portion of the barcode file indicates to the decoder the file type, v
 
 ### Compliance Indicator
 
-The Compliance Indicator is the first character of the header and indicates the start of the file. It is always the At sign (`@`) ([ASCII Code 64](https://www.ascii-code.com/64)).
+The compliance indicator is the first byte of the header and indicates the start of the barcode file. It is always the At sign (`"@"`) ([ASCII Code 64](https://www.ascii-code.com/64)).
 
 ### Data Element Separator
 
@@ -69,7 +69,31 @@ TODO
 
 ## Subfile Designator
 
-TODO
+| Field | Bytes | Field Name   | Data Type                     |
+|-------|-------|--------------|-------------------------------|
+| 1     | 2     | Subfile Type | 2 byte upper character string |
+| 2     | 4     | Offset       | 4-digit number                |
+| 3     | 4     | Length       | 4-digit number                |
+
+### Subfile Type
+
+This is the designator that identifies what type of data is contained in this portion of the file. The 2-character uppercase character field `“DL”` is the designator for DL subfile type, `“EN”` is the designator for EDL subfile type, and `“ID”` is the subfile type for non-DLs containing mandatory and optional data elements.
+
+Jurisdictions may define a subfile to contain jurisdiction-specific information. These subfiles are designated with the first character of “Z” and the second character is the first letter of the jurisdiction's name. For example, `"ZC"` would be the designator for a California or Colorado jurisdiction-defined subfile; `"ZQ"` would be the designator for a Quebec jurisdiction-defined subfile. In the case of a jurisdiction-defined subfile that has a first letter that could be more than one jurisdiction (e.g. California, Colorado, Connecticut) then other data, like the IIN, must be examined to determine the jurisdiction.
+
+**Example**: `"DL"`
+
+### Offset
+
+These bytes contain a 4 digit numeric value that specifies the number of bytes from the beginning of the barcode file to where the data related to the particular sub-file is located. The first byte (the compliance indicator) in the barcode file is located at offset 0.
+
+**Example**: `"0041"`
+
+### Length
+
+These bytes contain a 4 digit numeric value that specifies the length of the Subfile in bytes. The segment terminator must be included in calculating the length of the subfile. Each subfile must begin with the two-character Subfile Type and these two characters must also be included in the length.
+
+**Example**: `"0278"`
 
 ## Subfile
 
