@@ -69,6 +69,23 @@ TODO
 
 TODO
 
+### Header Example
+
+Raw string: `@\n\x1e\rANSI 636000100002`
+
+| Field                              | Value      |
+|------------------------------------|------------|
+| Compliance Indicator               | `"@"`      |
+| Data Element Seperator             | `"\n"`     |
+| Record Separator                   | `"\x1e"`   |
+| Segment Terminator                 | `"\r"`     |
+| File Type                          | `"ANSI "`  |
+| Issuer Identification Number (IIN) | `"636000"` |
+| AAMVA Version Number               | `"10"`     |
+| Jurisdiction Version Number        | `"00"`     |
+| Number of Entries                  | `"02"`     |
+
+
 ## Subfile Designator
 
 | Field | Bytes | Field Name   | Data Type                     |
