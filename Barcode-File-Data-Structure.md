@@ -23,15 +23,15 @@ All numbers must be zero filled.
 
 | Field | Bytes | Field Name                         | Data Type                                                                        |
 |-------|-------|------------------------------------|----------------------------------------------------------------------------------|
-| 1     | 1     | Compliance Indicator               | [At sign (@)](https://www.ascii-code.com/64) Punctuation Symbol `"@"`            |
-| 2     | 1     | Data Element Separator             | [Line Feed (␊)](https://www.ascii-code.com/10) Control Character `"\n"`          |
-| 3     | 1     | Record Separator                   | [Record Separator (␞)](https://www.ascii-code.com/30) Control Character `"\x1e"` |
-| 4     | 1     | Segment Terminator                 | [Carriage Return (␍)](https://www.ascii-code.com/13) Control Character `"\r"`    |
-| 5     | 5     | File Type                          | 5 byte upper character string `"ANSI "`                                          |
-| 6     | 6     | Issuer Identification Number (IIN) | 6-digit number                                                                   |
-| 7     | 2     | AAMVA Version Number               | 2-digit number                                                                   |
-| 8     | 2     | Jurisdiction Version Number        | 2-digit number                                                                   |
-| 9     | 2     | Number of Entries                  | 2-digit number                                                                   |
+| 1     | 1     | [Compliance Indicator](#compliance-indicator)               | [At sign (@)](https://www.ascii-code.com/64) Punctuation Symbol `"@"`            |
+| 2     | 1     | [Data Element Separator](#data-element-separator)             | [Line Feed (␊)](https://www.ascii-code.com/10) Control Character `"\n"`          |
+| 3     | 1     | [Record Separator](#record-separator)                   | [Record Separator (␞)](https://www.ascii-code.com/30) Control Character `"\x1e"` |
+| 4     | 1     | [Segment Terminator](#segment-terminator)                 | [Carriage Return (␍)](https://www.ascii-code.com/13) Control Character `"\r"`    |
+| 5     | 5     | [File Type](#file-type)                          | 5 byte upper character string `"ANSI "`                                          |
+| 6     | 6     | [Issuer Identification Number (IIN)](#issuer-identification-number-iin) | 6-digit number                                                                   |
+| 7     | 2     | [AAMVA Version Number](#aamva-version-number)               | 2-digit number                                                                   |
+| 8     | 2     | [Jurisdiction Version Number](#jurisdiction-version-number)        | 2-digit number                                                                   |
+| 9     | 2     | [Number of Entries](#number-of-entries)                  | 2-digit number                                                                   |
 
 ### Compliance Indicator
 
