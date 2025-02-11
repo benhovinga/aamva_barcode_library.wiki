@@ -2,7 +2,9 @@ After a scanning tool/app scans the barcode it will return a string, this is cal
 
 ## Header
 
-The header portion of the barcode file indicates to the decoder the file type, version, number of subfiles, and more. In version 1 of the specification the header has 8 fields, all versions after have 9 fields.
+The header portion of the barcode file indicates to the decoder the file type, version, number of subfiles, and more. Only in version 01 of specification the header has 8 fields. Version 02 introduced the "Jurisdiction Version Number" field, raising the number of fields to 9. All versions following have 9 fields.
+
+All numbers must be zero filled.
 
 **Version 01**
 
