@@ -1,8 +1,6 @@
-## Barcode File
-
 After a scanning tool/app scans the barcode it will return a string, this is called the barcode file. The barcode file has a combination of a header and one or more subfiles.
 
-### Header
+## Header
 
 The header portion of the barcode file indicates to the decoder the file type, version, number of subfiles, and more. In version 1 of the specification the header has 8 fields, all versions after have 9 fields.
 
@@ -33,46 +31,46 @@ The header portion of the barcode file indicates to the decoder the file type, v
 | 8     | 2     | Jurisdiction Version Number        | 2-digit number                                                                   |
 | 9     | 2     | Number of Entries                  | 2-digit number                                                                   |
 
-#### Compliance Indicator
+### Compliance Indicator
 
 The Compliance Indicator is the first character of the header and indicates the start of the file. It is always the At sign (`@`) ([ASCII Code 64](https://www.ascii-code.com/64)).
 
-#### Data Element Separator
+### Data Element Separator
 
 TODO
 
-#### Record Separator
+### Record Separator
 
 TODO
 
-#### Segment Terminator
+### Segment Terminator
 
 TODO
 
-#### File Type
+### File Type
 
 TODO
 
-#### Issuer Identification Number (IIN)
+### Issuer Identification Number (IIN)
 
 TODO
 
-#### AAMVA Version Number
+### AAMVA Version Number
 
 TODO
 
-#### Jurisdiction Version Number
+### Jurisdiction Version Number
 
 TODO
 
-#### Number of Entries
+### Number of Entries
 
 TODO
 
-### Subfile Designator
+## Subfile Designator
 
 TODO
 
-### Subfile
+## Subfile
 
 TODO
