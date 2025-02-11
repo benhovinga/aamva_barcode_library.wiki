@@ -43,31 +43,50 @@ The _Data Element Separator_ is used to indicate that a new data element is to f
 
 ### Record Separator
 
-TODO
+The Record Separator for this application is the Record Separator character (`"\x1e"`) ([ASCII Code 30](https://www.ascii-code.com/30)). There is no special case defined for when this field will be used. It is recommended for future growth. The Record Separator is the third character of the header.
 
 ### Segment Terminator
 
-TODO
+The Segment Terminator is used to end Subfiles where Field Identifiers are employed. The Segment Terminator for this application is the Carriage Return character (`"\r"`) ([ASCII Code 13](https://www.ascii-code.com/13)). The Segment Terminator is the fourth character of the header.
 
 ### File Type
 
-TODO
+This is the designator that identifies the file as an AAMVA compliant format. The designator is defined as the 5 byte upper character string `“ANSI “`, with a blank space after the fourth character.
 
 ### Issuer Identification Number (IIN)
 
-TODO
+This number uniquely identifies the issuing jurisdiction. The full 6-digit IIN should be encoded.
+
+A list of IIN's can be found on the [AAMVA website](https://www.aamva.org/identity/issuer-identification-numbers-(iin))
 
 ### AAMVA Version Number
 
-TODO
+This is a decimal value between 00 and 99 that specifies the version level of the PDF417 barcode format.
+
+Version “0” and "00" is reserved for bar codes printed to the specification of the American Association of Motor Vehicle Administrators (AAMVA) prior to the adoption of the AAMVA DL/ID-2000 standard.
+
+| Version | Specification |
+|---|---|
+| 01 | AAMVA DL/ID-2000 standard |
+| 02 | AAMVA Card Design Specification version 1.0, dated 09-2003 |
+| 03 | AAMVA Card Design Specification version 2.0, dated 03-2005 |
+| 04 | AAMVA Card Design Standard version 1.0, dated 07-2009 |
+| 05 | AAMVA Card Design Standard version 1.0, dated 07-2010 |
+| 06 | AAMVA Card Design Standard version 1.0, dated 07-2011 |
+| 07 | AAMVA Card Design Standard version 1.0, dated 06-2012 |
+| 08 | AAMVA Card Design Standard version 1.0, dated 08-2013 |
+| 09 | AAMVA Card Design Standard version 1.0, dated 09-2016 |
+| 10 | 2020 AAMVA DL/ID Card Design Standard version 1.0 |
+
+Should a need arise requiring major revision to the format, this field provides the means to accommodate additional revision.
 
 ### Jurisdiction Version Number
 
-TODO
+This is a decimal value between 00 and 99 that specifies the jurisdiction version level of the PDF417 barcode format. Jurisdictions implement incremental changes to their barcodes, including new jurisdiction-specific data, compression algorithms for digitized images, digital signatures, or new truncation conventions used for names and addresses. Each change to the barcode format within each AAMVA version (above) must be noted, beginning with Jurisdiction Version 00.
 
 ### Number of Entries
 
-TODO
+This is a decimal value between “01 and 99” that specifies the number of different Subfile types that are contained in the barcode. This value defines the number of individual [subfile designators](#subfile-designator) that follow. All subfile designators follow one behind the other. The data related to the first subfile designator follows the last Subfile Designator.
 
 ### Header Example
 
