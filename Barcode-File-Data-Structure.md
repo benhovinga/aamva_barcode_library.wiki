@@ -76,7 +76,7 @@ Version “0” and "00" is reserved for bar codes printed to the specification 
 | 07 | AAMVA Card Design Standard version 1.0, dated 06-2012 |
 | 08 | AAMVA Card Design Standard version 1.0, dated 08-2013 |
 | 09 | AAMVA Card Design Standard version 1.0, dated 09-2016 |
-| 10 | 2020 AAMVA DL/ID Card Design Standard version 1.0 |
+| 10 | [2020 AAMVA DL/ID Card Design Standard version 1.0](https://www.aamva.org/getmedia/99ac7057-0f4d-4461-b0a2-3a5532e1b35c/AAMVA-2020-DLID-Card-Design-Standard.pdf) (current) |
 
 Should a need arise requiring major revision to the format, this field provides the means to accommodate additional revision.
 
