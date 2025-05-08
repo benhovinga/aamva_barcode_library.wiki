@@ -27,7 +27,7 @@ This column is extracted exactly from the specification. The first letter indica
 
 **Versions**
 
-A checkmark in one of these columns indicates the data element is supported in that version of the specification.
+A checkmark in one of these columns indicates the data element is supported in that version of the specification. [List of versions](https://github.com/benhovinga/aamva_barcode_library/wiki/Barcode-File-Data-Structure#aamva-version-number)
 
 **Notes**
 
