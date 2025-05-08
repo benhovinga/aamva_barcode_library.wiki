@@ -13,6 +13,8 @@ The name of the data element as listed in the specification.
 - ID = Identification Card
 - DL = Driver License
 
+> Note: Version 1 doesn't specify this information.
+
 **Requirement**
 
 Indicates if the data element is optional or required.
