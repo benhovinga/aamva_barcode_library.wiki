@@ -1,8 +1,14 @@
 After a scanning tool/app scans the barcode it will return a string, this is called the barcode file. The barcode file has a combination of a header and one or more subfiles.
 
+**Example of a barcode file**
+
+```
+@\n\x1e\rANSI 636000100102DL00410278ZV03190008DLDAQT64235789\nDCSSAMPLE\nDDEN\nDACMICHAEL\nDDFN\nDADJOHN\nDDGN\nDCUJR\nDCAD\nDCBK\nDCDPH\nDBD06062019\nDBB06061986\nDBA12102024\nDBC1\nDAU068 in\nDAYBRO\nDAG2300 WEST BROAD STREET\nDAIRICHMOND\nDAJVA\nDAK232690000  \nDCF2424244747474786102204\nDCGUSA\nDCK123456789\nDDAF\nDDB06062018\nDDC06062020\nDDD1\rZVZVA01\r
+```
+
 ## Header
 
-The header portion of the barcode file indicates to the decoder the file type, version, number of subfiles, and more. Only in version 01 of specification the header has 8 fields. Version 02 introduced the "Jurisdiction Version Number" field, increasing the number of fields to 9. All versions following have 9 fields.
+The header portion of the barcode file indicates to the decoder the file type, version, number of subfiles, and more. Only in version 01 of the specification the header has 8 fields. Version 02 introduced the "Jurisdiction Version Number" field, increasing the number of fields to 9. All versions following have 9 fields.
 
 All numbers must be [zero filled](https://csrc.nist.gov/glossary/term/zero_fill).
 
