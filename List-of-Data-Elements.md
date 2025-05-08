@@ -21,7 +21,7 @@ Indicates if the data element is optional or required.
 
 This column is extracted exactly from the specification. The first letter indicates if the data element has a (F)ixed or (V)ariable length. The number indicates the length of the data element (this is the maximum length in the case of variable length data element). The remaining letters indicate the type of characters in the data element, (A)lpha, (N)umbers, (S)ymbols. 
 
-> Note: Version 1 doesn't specify this this information.
+> Note: Version 1 doesn't specify this information.
 
 **Versions**
 
