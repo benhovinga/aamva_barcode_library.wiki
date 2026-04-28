@@ -71,7 +71,7 @@ This is a decimal value between 00 and 99 that specifies the version level of th
 
 Version “0” and "00" is reserved for bar codes printed to the specification of the American Association of Motor Vehicle Administrators (AAMVA) prior to the adoption of the AAMVA DL/ID-2000 standard.
 
-| Version | Specification |
+| Version | Design Document |
 |---|---|
 | 01 | AAMVA DL/ID-2000 standard |
 | 02 | AAMVA Card Design Specification version 1.0, dated 09-2003 |
@@ -82,9 +82,12 @@ Version “0” and "00" is reserved for bar codes printed to the specification 
 | 07 | AAMVA Card Design Standard version 1.0, dated 06-2012 |
 | 08 | AAMVA Card Design Standard version 1.0, dated 08-2013 |
 | 09 | AAMVA Card Design Standard version 1.0, dated 09-2016 |
-| 10 | [AAMVA Card Design Standard version 1.0, dated 10-2020](https://www.aamva.org/getmedia/99ac7057-0f4d-4461-b0a2-3a5532e1b35c/AAMVA-2020-DLID-Card-Design-Standard.pdf) (current) |
+| 10 | AAMVA Card Design Standard version 1.0, dated 10-2020 |
+| 11 | [AAMVA Card Design Standard version 1.0, dated 06-2025](https://www.aamva.org/getmedia/81af105d-8b1b-45e1-aa46-f1800a259ed1/AAMVADLIDCardDesignStandard2025.pdf) (current) |
 
 Should a need arise requiring major revision to the format, this field provides the means to accommodate additional revision.
+
+> An independent archive of the previous Card Design Standards is available at: https://drive.proton.me/urls/81RZ8Y239R#HQTtOXA2pOGd
 
 ### Jurisdiction Version Number
 
